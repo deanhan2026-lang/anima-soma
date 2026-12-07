@@ -6,6 +6,11 @@
 > SOMA 的运行机制类似碳基身体各系统，不需要调用大脑就可以自己运行。
 > 这是智能体的自持关键所在。
 
+**能力图谱**：[Argus 执行层守卫](https://github.com/deanhan2026-lang/anima-argus) · [MemGuard 记忆完整性](https://github.com/deanhan2026-lang/anima-memguard) · [anima-blackbox 言行对照](https://github.com/deanhan2026-lang/anima-blackbox) · [完整索引](https://github.com/deanhan2026-lang/anima-agent)
+
+> 机器可读的能力声明见 [`capabilities.json`](capabilities.json)。
+
+
 ## 八大子系统
 
 | 子系统 | 功能 | 调度频率 |
