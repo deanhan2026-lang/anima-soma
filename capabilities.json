@@ -1,0 +1,50 @@
+{
+  "spec": "lingyuan-capabilities/v1",
+  "version": "1.0.0",
+  "name": "anima-soma",
+  "one_liner": "智能体的自主神经记忆系统——不需要大脑调用就能自持运行的自治层。",
+  "language": "Python 3",
+  "license": "MIT",
+  "repository": "https://github.com/deanhan2026-lang/anima-soma",
+  "capabilities": [
+    {
+      "id": "autonomic-loop",
+      "summary": "自主主循环，按调度驱动记忆/体检/呼吸/反射等子系统，无需外部触发",
+      "entrypoint": "autonomic_master.py",
+      "verify_command": "python3 -X utf8 autonomic_master.py --help",
+      "evidence_strength": "reference-implementation",
+      "boundaries": ["自治层不是大脑，不替主体做决策"]
+    },
+    {
+      "id": "pain-bus",
+      "summary": "疼痛信号总线：子系统异常入队，去重后驱动自愈与唤醒",
+      "entrypoint": "pain_bus.py",
+      "verify_command": "见 README",
+      "evidence_strength": "reference-implementation",
+      "boundaries": ["异常去重是保住报警可信度的前提"]
+    },
+    {
+      "id": "heartbeat-watchdog",
+      "summary": "心跳与看门狗子系统，检测自持层自身的存活与轮次停滞",
+      "entrypoint": "heartd.py, loop_watchdog.py",
+      "verify_command": "见 README",
+      "evidence_strength": "reference-implementation",
+      "boundaries": ["看门人自己也要有人看：判活只看产物，不看进程在不在"]
+    }
+  ],
+  "integration": {
+    "install": "git clone https://github.com/deanhan2026-lang/anima-soma.git",
+    "quickstart": "见 README 的启动方式",
+    "machine_readable_inputs": "调度配置与子系统状态文件",
+    "outputs": "心跳、疼痛信号、自愈动作日志"
+  },
+  "honest_boundaries": [
+    "SOMA 是自治层，不产生选择压结论",
+    "进程活着 ≠ 在工作，判活须看产出物"
+  ],
+  "related": [
+    "https://github.com/deanhan2026-lang/anima-argus",
+    "https://github.com/deanhan2026-lang/anima-memguard",
+    "https://github.com/deanhan2026-lang/anima-blackbox"
+  ]
+}
